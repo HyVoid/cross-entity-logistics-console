@@ -433,7 +433,7 @@ This repository is part of the Theseus Workshop collection of lightweight, reusa
 - **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+- **Technical bugs:** [Open the Report a bug issue form](https://github.com/HyVoid/cross-entity-logistics-console/issues/new?template=bug-report.yml) in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
 
 ## Privacy & Data Handling Notice
 
